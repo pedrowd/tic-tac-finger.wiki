@@ -1,6 +1,6 @@
 # **_How to play:_**
 ## **_basics:_**
-### **choose a place to put a symbol, like in hash,**
+### **choose a place to put a symbol, like in tic-tac-toe,**
 ### **but, if 2 symbols collapse, then battle!,**
 ## **_battles:_**
 ### **something like this:**
