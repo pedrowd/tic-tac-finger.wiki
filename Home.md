@@ -1,1 +1,2 @@
-Welcome to the hash-2 wiki!
+# Welcome to the tic-tac-finger wiki!
+### an cool wiki about tic-tac-finger!
